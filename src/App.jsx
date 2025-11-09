@@ -12,19 +12,19 @@ export const App = () => {
   return (
     <div>
       <Helmet>
-        <title>Javohirs blog</title>
+        <title>Javohir.ru</title>
       </Helmet>
 
       <h2
         className="gradient-text zoom-in"
-        data-aos="fade-right"
+        data-aos="fade-down-right"
         data-aos-duration="2000"
       >
         Coming
       </h2>
       <h2
         className="gradient-text zoom-in"
-        data-aos="fade-left"
+        data-aos="fade-up-left"
         data-aos-duration="2000"
       >
         Soon...
